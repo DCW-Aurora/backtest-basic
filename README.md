@@ -27,9 +27,17 @@ This is a research tool only. It is not investment advice and does not place liv
 
 ## Local Run
 
+Single-stock Version1:
+
 ```powershell
 python -m pip install -r requirements.txt
 python -m streamlit run dashboard.py
+```
+
+Multi-stock Version2:
+
+```powershell
+python -m streamlit run dashboard_v2.py
 ```
 
 ## CSV Format
@@ -41,6 +49,12 @@ Date,Open,High,Low,Close,Adj Close,Volume
 ```
 
 `Adj Close` is optional. When it exists, the app can adjust OHLC by `Adj Close / Close`.
+
+Version2 accepts one combined CSV with up to 50 tickers:
+
+```text
+ticker,date,open,high,low,close,adj_close,volume
+```
 
 ## Hugging Face Spaces
 
